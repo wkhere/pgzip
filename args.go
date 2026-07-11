@@ -195,7 +195,9 @@ func toplevelHelp() {
 	fmt.Printf(usage, defaultAction.compressLevel)
 }
 
-const usage = `Usage: pgzip FLAGS] [FILE1] [FILE2]
+const usage = `Parallel gzip.
+
+Usage: pgzip FLAGS] [FILE1] [FILE2]
     -z, --compress     compress (default true)
     -d, --decompress   decompress
     -N, --level=N      compress level, -2..9 (default %d)

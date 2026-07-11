@@ -1,11 +1,22 @@
 + accept file args, use '-' for stdin/stdout
 + check if pgzip.Reader needs safeClose
 
-- args changes:
-  - treat all arg files as input, like classic gzip
+potential args changes, for the compatility with the classic gzip:
+  - treat all arg files as input
   - thus: guess output file (add/remove suffix, error if can't be guessed)
   - output to stdout with -c
     - with multiple input files, all inputs are processed into one output
   - input from stdin if input given as '-'
     - implies -c
     - '-' can't be mixed with files
+
+current args:
+  + treat all arg files as input, like the classic gzip
+  + thus: guess output file (add/remove suffix, error if can't be guessed)
+  ! but! don't delete input files - unlike the classic gzip
+  + output to stdout with '-' (not -c)
+  + input from stdin with '-'
+  - consider this: with an extra flag for multiple input files (including '-'),
+    all inputs can be processed into the one output;
+    the advantage here over the classic gzip is that stdin can be mixed
+    with files and can occur at any position.

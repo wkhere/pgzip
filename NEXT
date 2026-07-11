@@ -1,5 +1,6 @@
 + accept file args, use '-' for stdin/stdout
 + check if pgzip.Reader needs safeClose
+- warning (error?) on compressing already compressed input
 
 potential args changes, for the compatility with the classic gzip:
   - treat all arg files as input

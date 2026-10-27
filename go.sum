@@ -1,5 +1,5 @@
-codeberg.org/wkhere/argp v0.16.1 h1:R5AEd5Q4GxSBk3B2Md1efUNwp93Ecjy2OqRT/rFkUY4=
-codeberg.org/wkhere/argp v0.16.1/go.mod h1:qgaRTcznZVSQrAgssRm17hTQLYlGNrzswqTuoXhoEEw=
+codeberg.org/wkhere/argp v0.16.2 h1:tIwT4vSh4A2NigXKm3FybSsMT9E0HAdkNgd3/grWHyw=
+codeberg.org/wkhere/argp v0.16.2/go.mod h1:qgaRTcznZVSQrAgssRm17hTQLYlGNrzswqTuoXhoEEw=
 github.com/klauspost/compress v1.14.1 h1:hLQYb23E8/fO+1u53d02A97a8UnsddcvYzq4ERRU4ds=
 github.com/klauspost/compress v1.14.1/go.mod h1:/3/Vjq9QcHkK5uEr5lBEmyoZ1iFhe47etQ6QUkpK6sk=
 github.com/klauspost/pgzip v1.2.5 h1:qnWYvvKqedOF2ulHpMG72XQol4ILEJ8k2wwRl/Km8oE=
